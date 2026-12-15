@@ -21,3 +21,24 @@ void Carre::Afficher() {
     cout << "Position Y : " << sy << endl;
     cout << "Longueur du cote : " << cote << endl;
 }
+
+int Carre::Getsx() {
+    
+    return sx;
+    
+}
+
+int Carre::Getsy() {
+    
+    
+    return sy;
+    
+}
+
+int Carre::GetCote() {
+    
+    return cote;
+
+
+}
+

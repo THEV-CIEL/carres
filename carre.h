@@ -33,11 +33,34 @@ public:
     void Setcote(int cote1);
 
     /*
-     Fonction : Affiche le carré
+     Fonction : Affiche le carre
      Paramètre en sortie : Aucun
      Valeur de retour : Aucune
      */
     void Afficher();
+
+
+    /*
+     Fonction : Affiche sx
+     Paramètre en sortie : Aucun
+     Valeur de retour : sx
+     */
+    int Getsx();
+
+    /*
+     Fonction : Affiche sy
+     Paramètre en sortie : Aucun
+     Valeur de retour : sy
+     */
+    int Getsy();
+
+
+    /*
+     Fonction : Affiche le cote
+     Paramètre en sortie : Aucun
+     Valeur de retour : cote
+     */
+    int GetCote();
 };
 
 #endif 

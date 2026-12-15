@@ -28,6 +28,12 @@ int main() {
 
     // Affichage le carré
     monCarre.Afficher();
+    
+
+    cout << "les gets : ";
+    cout << "x : "<< monCarre.Getsx() << endl ;
+    cout << "y : "<< monCarre.Getsy()<< endl;
+    cout << "cote : "<< monCarre.GetCote() << endl;
 
     return 0;
 }
