@@ -1,13 +1,43 @@
-#pragma once
+#ifndef CARRE_H
+#define CARRE_H
 
-void Setsx(int sx1);
+class Carre {
+private:
+    int sx;   
+    int sy;   
+    int cote; 
 
+public:
+    /*
+     Fonction : Affecte la valeur de l'attribut sx
+     Paramètre en entrée : sx1 coordonnée X
+     Paramètre en sortie : Aucun
+     Valeur de retour : Aucune
+     */
+    void Setsx(int sx1);
 
+    /*
+     Fonction : Affecte la valeur passée en paramètre à l'attribut sy
+     Paramètre en entrée : sy1 coordonnée Y
+     Paramètre en sortie : Aucun
+     Valeur de retour : Aucune
+     */
+    void Setsy(int sy1);
 
-void Setsy(int sy1);
+    /*
+     Fonction : Affecte la valeur passée en paramètre à l'attribut cote
+     Paramètre en entrée : cote1 longueur du côté
+     Paramètre en sortie : Aucun
+     Valeur de retour : Aucune
+     */
+    void Setcote(int cote1);
 
+    /*
+     Fonction : Affiche le carré
+     Paramètre en sortie : Aucun
+     Valeur de retour : Aucune
+     */
+    void Afficher();
+};
 
-void Setcote(int cote1);
-
-
-void Afficher();
+#endif 
